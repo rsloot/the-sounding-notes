@@ -8,7 +8,7 @@ Article: [The Sounding](https://thesounding.substack.com), November 17, 2026.
 
 | Source | Series | Frequency | Range used |
 |---|---|---|---|
-| Energy Information Administration, EIA-860M Preliminary Monthly Electric Generator Inventory | "Planned" and "Canceled or Postponed" sheets | Monthly editions | January 2016-2020, July 2017-2021, January 2024-2026, March 2025, July 2025, July 2026 and September 2026 (September released 2026-10-23); the chart also uses January 2021-2023 |
+| Energy Information Administration, EIA-860M Preliminary Monthly Electric Generator Inventory | "Planned" and "Canceled or Postponed" sheets | Monthly editions | January 2016-2020, July 2017-2021, January 2024-2026, March 2025, July 2025, July 2026 and September 2026 (September released 2026-10-23); the chart also uses January 2021-2023; October 2026 for the forecast check |
 | Energy Information Administration, EIA-860 | 2025 final Utility file, "Entity Type" (released 2026-09-10) | Annual | 2025 |
 | Entergy Corporation | Form 10-Q, third quarter 2026 (filed 2026-11-02, EDGAR) | Quarterly | As of September 30, 2026 |
 | Evergy, Inc. | Form 10-Q, third quarter 2026 (filed 2026-11-05, EDGAR) | Quarterly | As of September 30, 2026 |
@@ -72,6 +72,38 @@ Duke Energy coverage gap: the Planned sheet has no Duke Energy gas units in any 
 - Utility units that appeared on the canceled sheet only temporarily are not counted as cancellations: OG&E Tinker (Jan 2025 edition only, later operating) and AECI Ripley (Feb-May 2026, back on Planned).
 - Utility additions to the sheet, Jan 2024-Sep 2026: Arizona Electric Power Cooperative, Apache Station GT7 and GT8, 51.1 MW each.
 - Independent additions to the sheet, Jan 2024-Sep 2026: 4.013 GW, including Coronado Power Ventures (1,282 MW), two FGE Texas plants (743 MW each) and Gila Bend (900 MW).
+
+## How the forecast is graded (added November 29, 2026)
+
+The article's forecast leaves some grading details open. These rules fill them in. They were written on November 29, 2026, after EIA's October 2026 edition came out on November 24 and after I had computed its results, so I knew how each choice would affect the grade. No grade had been published.
+
+- **Comparison.** For the two cancellation parts, each edition's "Canceled or Postponed" sheet is compared with the January 2026 edition's. A unit counts as added if its Plant ID and Generator ID are on the later sheet and not on January's.
+- **Units.** As in the article: natural gas combined-cycle and combustion-turbine units, nameplate MW. Utilities are sector "Electric Utility". Independent power producers (IPPs) are "IPP CHP" and "IPP Non-CHP". Fermi America, identified by entity name, counts in the cancellation comparison and is left out of the utility share. Other sectors count for neither side; since January that leaves out one unit added to the sheet, BASF's Geismar GEN4 (45 MW, Industrial CHP).
+- **Units that were on January's sheet and later left it are not subtracted.** The article says "newly added" and "will add more". This choice changes the grade of the second part (my arithmetic, January to October 2026):
+
+| Method | Utilities | IPPs | Second part |
+|---|---|---|---|
+| Everything added (the rule) | 102.2 MW | 25.5 MW | Behind |
+| Additions minus units that left the sheet | 22.2 MW | 25.5 MW | Would be on track |
+| Additions after September 2026, the edition the article used | 0 MW | 0 MW | Behind (not more than utilities) |
+
+  The article states the January 2026 baseline for the first part only; I apply it to the second too. The January-to-September figures were the same, so the second part was already behind when the article was published.
+
+  The 80 MW that left the sheet is two Black Hills units at Cheyenne Prairie (02B and 03A). They were on January's sheet and are not on September's or October's. Both are on the Planned sheet in September and October. If they return to the canceled sheet, they will not count as added.
+- **Units listed only in between.** A unit that was on the sheet after January but is not on the edition being graded does not count. This matches the line under "Cohorts and cancellations" on units that appeared only temporarily. Associated Electric's Ripley unit (RP1, 419 MW, a utility unit) was on the sheet from February to May 2026 and is on the Planned sheet in the September and October editions. Counting it would put utilities at about 521 MW. The first part would still be on track, and the second would be further behind.
+- **When each part is graded.** The "I am wrong if" limits apply to every edition through March 2027. So does the third part, because the article says the share "stays" at or above 65%. The first two parts get their final grade on the March 2027 edition. Grades before that are progress checks.
+
+Check on the October 2026 edition (released November 24; monthly data; nameplate MW; recomputed in Python on November 29):
+
+| Part | Result | Status |
+|---|---|---|
+| 1. Utilities add less than 1 GW | 102.2 MW (Apache Station GT7 and GT8) | On track |
+| 2. IPPs, Fermi included, add more than utilities | 25.5 MW (NET Power La Porte) against 102.2 MW | Behind |
+| 3. Utility share, excluding Fermi, at or above 65% | 69.765% (39,811.9 of 57,065.7 MW), from 70.441% in September | On track |
+
+- All of the fall in utility planned capacity from September to October is Entergy Texas's Orange County Advanced Power Station (453 + 453 + 400 = 1,306 MW), which moved to the Operating sheet.
+- Outside the article's unit definition: Entergy Louisiana's six Bayou Power Station engines (112.8 MW, utility) are also on the canceled sheet and were not there in January.
+- File hashes (SHA-256): january_generator2026.xlsx a02a0262c98e6b4fc8451e3f88c3983c2edd015b1bff2c5174df91e331ae9cf8; september_generator2026.xlsx bcef74e1af991680731aeecfda967f5950db4ce739bb584edd8b8774c7e6da17; october_generator2026.xlsx 18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c.
 
 ## Company filings
 
