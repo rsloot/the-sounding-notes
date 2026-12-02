@@ -20,3 +20,4 @@ The rules:
 | 2026-11-19 | Smith's Revenge | [notes](smiths-revenge/README.md) |
 | 2026-11-23 | Only One in Four Businesses Uses AI. That's the Bull Case. | [notes](one-in-four-businesses/README.md) |
 | 2026-11-24 | AI Shopping Agents Could Mean Better Markets and Worse Institutions | [notes](ai-shopping-agents/README.md) |
+| 2026-12-01 | The Banks Paying Their Parents Are Nearly Out of Room | [notes](bank-dividends-to-parents/README.md) |
