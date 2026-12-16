@@ -1,0 +1,614 @@
+{
+ "pulled": "2026-12-08",
+ "series": {
+  "grocer_margin": "WPU5811",
+  "supermarket_margin": "PCU445110445110",
+  "producer_food": "WPUFD4111",
+  "cpi_food_home": "CUUR0000SAF11",
+  "wholesale_food_margin": "WPU5781",
+  "import_food": "IR0",
+  "retail_margin_all": "WPU58",
+  "gm_grocery": "AIES4451GMAUS",
+  "sales_grocery": "AIES4451RCTUS",
+  "qfr_sales": "QFR101445USNO",
+  "qfr_opinc": "QFR104445USNO",
+  "qfr_niat": "QFR115445USNO",
+  "ulc_supermarkets": "IPUHN445110U100000000",
+  "prod_supermarkets": "IPUHN445110L000000000",
+  "cpi_all": "CPIAUCNS",
+  "ahe_private": "CES0500000003"
+ },
+ "range": {
+  "grocer_margin": [
+   "2009-03-01",
+   "2026-10-01"
+  ],
+  "supermarket_margin": [
+   "1999-12-01",
+   "2026-10-01"
+  ],
+  "producer_food": [
+   "1947-01-01",
+   "2026-10-01"
+  ],
+  "cpi_food_home": [
+   "1947-01-01",
+   "2026-10-01"
+  ],
+  "wholesale_food_margin": [
+   "2009-06-01",
+   "2026-10-01"
+  ],
+  "import_food": [
+   "1977-09-01",
+   "2026-10-01"
+  ],
+  "retail_margin_all": [
+   "2009-06-01",
+   "2026-10-01"
+  ],
+  "gm_grocery": [
+   "1993-01-01",
+   "2024-01-01"
+  ],
+  "sales_grocery": [
+   "1992-01-01",
+   "2024-01-01"
+  ],
+  "qfr_sales": [
+   "2000-10-01",
+   "2026-07-01"
+  ],
+  "qfr_opinc": [
+   "2000-10-01",
+   "2026-07-01"
+  ],
+  "qfr_niat": [
+   "2000-10-01",
+   "2026-07-01"
+  ],
+  "ulc_supermarkets": [
+   "1987-01-01",
+   "2025-01-01"
+  ],
+  "prod_supermarkets": [
+   "1987-01-01",
+   "2025-01-01"
+  ],
+  "cpi_all": [
+   "1913-01-01",
+   "2026-10-01"
+  ],
+  "ahe_private": [
+   "2006-03-01",
+   "2026-11-01"
+  ]
+ },
+ "prices": {
+  "grocer_margin": {
+   "first": "2009-03-01",
+   "last": "2026-10-01",
+   "last_level": 204.468,
+   "record_month": "2026-10-01",
+   "record_level": 204.468,
+   "dec2019": 134.1,
+   "dec2022": 169.627,
+   "sep2026": 201.49,
+   "oct2026": 204.468,
+   "oct2025": 188.511,
+   "sep2025": 188.923,
+   "pct_dec2022_to_sep2026": 18.78,
+   "pct_dec2022_to_oct2026": 20.54,
+   "pct_dec2019_to_oct2026": 52.47,
+   "pct_dec2019_to_dec2022": 26.49,
+   "yoy_sep2026": 6.65,
+   "yoy_oct2026": 8.46,
+   "jan_sep_2026_vs_2025_pct": 5.34,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "supermarket_margin": {
+   "first": "1999-12-01",
+   "last": "2026-10-01",
+   "last_level": 301.713,
+   "record_month": "2026-10-01",
+   "record_level": 301.713,
+   "dec2019": 205.0,
+   "dec2022": 255.255,
+   "sep2026": 301.575,
+   "oct2026": 301.713,
+   "oct2025": 283.965,
+   "sep2025": 288.804,
+   "pct_dec2022_to_sep2026": 18.15,
+   "pct_dec2022_to_oct2026": 18.2,
+   "pct_dec2019_to_oct2026": 47.18,
+   "pct_dec2019_to_dec2022": 24.51,
+   "yoy_sep2026": 4.42,
+   "yoy_oct2026": 6.25,
+   "jan_sep_2026_vs_2025_pct": 3.75,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "producer_food": {
+   "first": "1947-01-01",
+   "last": "2026-10-01",
+   "last_level": 287.881,
+   "record_month": "2025-02-01",
+   "record_level": 288.71,
+   "dec2019": 215.1,
+   "dec2022": 274.664,
+   "sep2026": 283.638,
+   "oct2026": 287.881,
+   "oct2025": 285.333,
+   "sep2025": 286.618,
+   "pct_dec2022_to_sep2026": 3.27,
+   "pct_dec2022_to_oct2026": 4.81,
+   "pct_dec2019_to_oct2026": 33.84,
+   "pct_dec2019_to_dec2022": 27.69,
+   "yoy_sep2026": -1.04,
+   "yoy_oct2026": 0.89,
+   "jan_sep_2026_vs_2025_pct": 0.16,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "cpi_food_home": {
+   "first": "1947-01-01",
+   "last": "2026-10-01",
+   "last_level": 322.876,
+   "record_month": "2026-10-01",
+   "record_level": 322.876,
+   "dec2019": 241.75,
+   "dec2022": 299.089,
+   "sep2026": 321.758,
+   "oct2026": 322.876,
+   "oct2025": null,
+   "sep2025": 316.042,
+   "pct_dec2022_to_sep2026": 7.58,
+   "pct_dec2022_to_oct2026": 7.95,
+   "pct_dec2019_to_oct2026": 33.56,
+   "pct_dec2019_to_dec2022": 23.72,
+   "yoy_sep2026": 1.81,
+   "yoy_oct2026": null,
+   "jan_sep_2026_vs_2025_pct": 2.39,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "wholesale_food_margin": {
+   "first": "2009-06-01",
+   "last": "2026-10-01",
+   "last_level": 175.846,
+   "record_month": "2026-10-01",
+   "record_level": 175.846,
+   "dec2019": 114.9,
+   "dec2022": 136.497,
+   "sep2026": 168.732,
+   "oct2026": 175.846,
+   "oct2025": 161.902,
+   "sep2025": 165.433,
+   "pct_dec2022_to_sep2026": 23.62,
+   "pct_dec2022_to_oct2026": 28.83,
+   "pct_dec2019_to_oct2026": 53.04,
+   "pct_dec2019_to_dec2022": 18.8,
+   "yoy_sep2026": 1.99,
+   "yoy_oct2026": 8.61,
+   "jan_sep_2026_vs_2025_pct": 1.63,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "import_food": {
+   "first": "1977-09-01",
+   "last": "2026-10-01",
+   "last_level": 229.5,
+   "record_month": "2025-02-01",
+   "record_level": 236.1,
+   "dec2019": 177.7,
+   "dec2022": 209.0,
+   "sep2026": 229.9,
+   "oct2026": 229.5,
+   "oct2025": 225.7,
+   "sep2025": 222.5,
+   "pct_dec2022_to_sep2026": 10.0,
+   "pct_dec2022_to_oct2026": 9.81,
+   "pct_dec2019_to_oct2026": 29.15,
+   "pct_dec2019_to_dec2022": 17.61,
+   "yoy_sep2026": 3.33,
+   "yoy_oct2026": 1.68,
+   "jan_sep_2026_vs_2025_pct": -1.28,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "retail_margin_all": {
+   "first": "2009-06-01",
+   "last": "2026-10-01",
+   "last_level": 165.478,
+   "record_month": "2026-10-01",
+   "record_level": 165.478,
+   "dec2019": 118.5,
+   "dec2022": 154.163,
+   "sep2026": 162.268,
+   "oct2026": 165.478,
+   "oct2025": 157.786,
+   "sep2025": 156.777,
+   "pct_dec2022_to_sep2026": 5.26,
+   "pct_dec2022_to_oct2026": 7.34,
+   "pct_dec2019_to_oct2026": 39.64,
+   "pct_dec2019_to_dec2022": 30.1,
+   "yoy_sep2026": 3.5,
+   "yoy_oct2026": 4.87,
+   "jan_sep_2026_vs_2025_pct": 3.62,
+   "months_used": [
+    9,
+    9
+   ]
+  },
+  "cpi_all": {
+   "first": "1913-01-01",
+   "last": "2026-10-01",
+   "last_level": 337.511,
+   "record_month": "2026-10-01",
+   "record_level": 337.511,
+   "dec2019": 256.974,
+   "dec2022": 296.797,
+   "sep2026": 336.94,
+   "oct2026": 337.511,
+   "oct2025": null,
+   "sep2025": 324.8,
+   "pct_dec2022_to_sep2026": 13.53,
+   "pct_dec2022_to_oct2026": 13.72,
+   "pct_dec2019_to_oct2026": 31.34,
+   "pct_dec2019_to_dec2022": 15.5,
+   "yoy_sep2026": 3.74,
+   "yoy_oct2026": null,
+   "jan_sep_2026_vs_2025_pct": 3.35,
+   "months_used": [
+    9,
+    9
+   ]
+  }
+ },
+ "census_gross_margin_pct_of_sales": {
+  "1993": 24.45,
+  "1994": 24.51,
+  "1995": 25.33,
+  "1996": 25.39,
+  "1997": 25.46,
+  "1998": 25.99,
+  "1999": 26.93,
+  "2000": 26.56,
+  "2001": 28.22,
+  "2002": 28.42,
+  "2003": 28.65,
+  "2004": 28.93,
+  "2005": 28.59,
+  "2006": 28.89,
+  "2007": 28.88,
+  "2008": 28.61,
+  "2009": 28.04,
+  "2010": 28.04,
+  "2011": 27.74,
+  "2012": 27.16,
+  "2013": 26.86,
+  "2014": 26.58,
+  "2015": 26.93,
+  "2016": 26.91,
+  "2017": 27.04,
+  "2018": 26.89,
+  "2019": 27.47,
+  "2020": 28.2,
+  "2021": 28.48,
+  "2022": 29.39,
+  "2023": 30.77,
+  "2024": 31.25
+ },
+ "split": {
+  "dec2022_sep2026": {
+   "from": "2022-12-01",
+   "to": "2026-09-01",
+   "margin_share_used": 0.2939,
+   "margin_pct": 18.78,
+   "producer_food_pct": 3.27,
+   "cpi_food_home_pct": 7.58,
+   "margin_points": 5.52,
+   "food_points": 2.31,
+   "implied_shelf_pct": 7.83,
+   "margin_share_of_implied": 70.5,
+   "margin_points_over_cpi": 72.8
+  },
+  "dec2022_oct2026": {
+   "from": "2022-12-01",
+   "to": "2026-10-01",
+   "margin_share_used": 0.2939,
+   "margin_pct": 20.54,
+   "producer_food_pct": 4.81,
+   "cpi_food_home_pct": 7.95,
+   "margin_points": 6.04,
+   "food_points": 3.4,
+   "implied_shelf_pct": 9.43,
+   "margin_share_of_implied": 64.0,
+   "margin_points_over_cpi": 75.9
+  },
+  "dec2019_dec2022": {
+   "from": "2019-12-01",
+   "to": "2022-12-01",
+   "margin_share_used": 0.2747,
+   "margin_pct": 26.49,
+   "producer_food_pct": 27.69,
+   "cpi_food_home_pct": 23.72,
+   "margin_points": 7.28,
+   "food_points": 20.08,
+   "implied_shelf_pct": 27.36,
+   "margin_share_of_implied": 26.6,
+   "margin_points_over_cpi": 30.7
+  },
+  "dec2019_sep2026": {
+   "from": "2019-12-01",
+   "to": "2026-09-01",
+   "margin_share_used": 0.2747,
+   "margin_pct": 50.25,
+   "producer_food_pct": 31.86,
+   "cpi_food_home_pct": 33.1,
+   "margin_points": 13.8,
+   "food_points": 23.11,
+   "implied_shelf_pct": 36.91,
+   "margin_share_of_implied": 37.4,
+   "margin_points_over_cpi": 41.7
+  },
+  "sm_index_dec2022_sep2026": {
+   "supermarket_margin_pct": 18.15,
+   "margin_points": 5.33
+  }
+ },
+ "qfr_annual": {
+  "2000": {
+   "quarters": 1,
+   "sales_m": 76151.0,
+   "op_income_m": 3144.0,
+   "op_margin_pct": 4.13,
+   "after_tax_margin_pct": 2.0
+  },
+  "2001": {
+   "quarters": 4,
+   "sales_m": 310840.0,
+   "op_income_m": 12878.0,
+   "op_margin_pct": 4.14,
+   "after_tax_margin_pct": 1.8
+  },
+  "2002": {
+   "quarters": 4,
+   "sales_m": 311787.0,
+   "op_income_m": 13007.0,
+   "op_margin_pct": 4.17,
+   "after_tax_margin_pct": 1.69
+  },
+  "2003": {
+   "quarters": 4,
+   "sales_m": 326441.0,
+   "op_income_m": 9818.0,
+   "op_margin_pct": 3.01,
+   "after_tax_margin_pct": 1.15
+  },
+  "2004": {
+   "quarters": 4,
+   "sales_m": 359961.0,
+   "op_income_m": 10018.0,
+   "op_margin_pct": 2.78,
+   "after_tax_margin_pct": 1.3
+  },
+  "2005": {
+   "quarters": 4,
+   "sales_m": 374943.0,
+   "op_income_m": 11798.0,
+   "op_margin_pct": 3.15,
+   "after_tax_margin_pct": 1.46
+  },
+  "2006": {
+   "quarters": 4,
+   "sales_m": 373246.0,
+   "op_income_m": 11760.0,
+   "op_margin_pct": 3.15,
+   "after_tax_margin_pct": 1.61
+  },
+  "2007": {
+   "quarters": 4,
+   "sales_m": 379390.0,
+   "op_income_m": 14346.0,
+   "op_margin_pct": 3.78,
+   "after_tax_margin_pct": 2.37
+  },
+  "2008": {
+   "quarters": 4,
+   "sales_m": 397190.0,
+   "op_income_m": 13006.0,
+   "op_margin_pct": 3.27,
+   "after_tax_margin_pct": 1.07
+  },
+  "2009": {
+   "quarters": 4,
+   "sales_m": 389049.0,
+   "op_income_m": 12289.0,
+   "op_margin_pct": 3.16,
+   "after_tax_margin_pct": 0.86
+  },
+  "2010": {
+   "quarters": 4,
+   "sales_m": 395500.0,
+   "op_income_m": 11853.0,
+   "op_margin_pct": 3.0,
+   "after_tax_margin_pct": 1.03
+  },
+  "2011": {
+   "quarters": 4,
+   "sales_m": 425109.0,
+   "op_income_m": 12530.0,
+   "op_margin_pct": 2.95,
+   "after_tax_margin_pct": 1.26
+  },
+  "2012": {
+   "quarters": 4,
+   "sales_m": 440807.0,
+   "op_income_m": 13390.0,
+   "op_margin_pct": 3.04,
+   "after_tax_margin_pct": 1.5
+  },
+  "2013": {
+   "quarters": 4,
+   "sales_m": 447197.0,
+   "op_income_m": 13473.0,
+   "op_margin_pct": 3.01,
+   "after_tax_margin_pct": 2.31
+  },
+  "2014": {
+   "quarters": 4,
+   "sales_m": 460266.0,
+   "op_income_m": 13661.0,
+   "op_margin_pct": 2.97,
+   "after_tax_margin_pct": 1.56
+  },
+  "2015": {
+   "quarters": 4,
+   "sales_m": 463718.0,
+   "op_income_m": 15203.0,
+   "op_margin_pct": 3.28,
+   "after_tax_margin_pct": 1.74
+  },
+  "2016": {
+   "quarters": 4,
+   "sales_m": 469751.0,
+   "op_income_m": 14324.0,
+   "op_margin_pct": 3.05,
+   "after_tax_margin_pct": 1.59
+  },
+  "2017": {
+   "quarters": 4,
+   "sales_m": 469907.0,
+   "op_income_m": 12066.0,
+   "op_margin_pct": 2.57,
+   "after_tax_margin_pct": 1.64
+  },
+  "2018": {
+   "quarters": 4,
+   "sales_m": 475192.0,
+   "op_income_m": 12153.0,
+   "op_margin_pct": 2.56,
+   "after_tax_margin_pct": 1.44
+  },
+  "2019": {
+   "quarters": 4,
+   "sales_m": 488618.0,
+   "op_income_m": 14272.0,
+   "op_margin_pct": 2.92,
+   "after_tax_margin_pct": 2.05
+  },
+  "2020": {
+   "quarters": 4,
+   "sales_m": 540433.0,
+   "op_income_m": 19743.0,
+   "op_margin_pct": 3.65,
+   "after_tax_margin_pct": 2.7
+  },
+  "2021": {
+   "quarters": 4,
+   "sales_m": 544718.0,
+   "op_income_m": 21675.0,
+   "op_margin_pct": 3.98,
+   "after_tax_margin_pct": 3.09
+  },
+  "2022": {
+   "quarters": 4,
+   "sales_m": 557937.0,
+   "op_income_m": 23793.0,
+   "op_margin_pct": 4.26,
+   "after_tax_margin_pct": 3.0
+  },
+  "2023": {
+   "quarters": 4,
+   "sales_m": 580480.0,
+   "op_income_m": 24539.0,
+   "op_margin_pct": 4.23,
+   "after_tax_margin_pct": 3.23
+  },
+  "2024": {
+   "quarters": 4,
+   "sales_m": 587236.0,
+   "op_income_m": 20973.0,
+   "op_margin_pct": 3.57,
+   "after_tax_margin_pct": 2.6
+  },
+  "2025": {
+   "quarters": 4,
+   "sales_m": 620987.0,
+   "op_income_m": 16566.0,
+   "op_margin_pct": 2.67,
+   "after_tax_margin_pct": 1.65
+  },
+  "2026": {
+   "quarters": 3,
+   "sales_m": 471355.0,
+   "op_income_m": 10614.0,
+   "op_margin_pct": 2.25,
+   "after_tax_margin_pct": 1.39
+  }
+ },
+ "qfr_quarterly_op_margin": {
+  "2022-01": 4.73,
+  "2022-04": 4.69,
+  "2022-07": 3.59,
+  "2022-10": 4.08,
+  "2023-01": 4.18,
+  "2023-04": 4.61,
+  "2023-07": 4.22,
+  "2023-10": 3.88,
+  "2024-01": 3.92,
+  "2024-04": 3.75,
+  "2024-07": 3.25,
+  "2024-10": 3.39,
+  "2025-01": 2.79,
+  "2025-04": 3.08,
+  "2025-07": 2.28,
+  "2025-10": 2.51,
+  "2026-01": 2.17,
+  "2026-04": 2.44,
+  "2026-07": 2.14
+ },
+ "bls_supermarket_productivity": {
+  "ulc_supermarkets": {
+   "2017": 100.0,
+   "2018": 99.345,
+   "2019": 100.138,
+   "2020": 104.687,
+   "2021": 105.616,
+   "2022": 114.174,
+   "2023": 123.404,
+   "2024": 126.498,
+   "2025": 131.732
+  },
+  "prod_supermarkets": {
+   "2017": 100.0,
+   "2018": 101.98,
+   "2019": 104.367,
+   "2020": 107.364,
+   "2021": 109.902,
+   "2022": 107.571,
+   "2023": 106.87,
+   "2024": 111.009,
+   "2025": 107.939
+  }
+ },
+ "ahe_private": {
+  "dec2022": 32.94,
+  "oct2026": 38.02,
+  "pct": 15.42
+ }
+}
